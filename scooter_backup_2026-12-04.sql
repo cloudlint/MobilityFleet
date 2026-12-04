@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict Z7QzCEEZM6Mf8k0ZxIXalWKRH9LIWMHRa4tfZsec1HKVbb4Ay7w7LjEdto2xpmG
+\restrict 9UcMaLbsCg7zBxMXXcoQFdWpefbUHD9Qmm3hVeaBZK6HjHi0CRcLIJM53iyMZWo
 
 -- Dumped from database version 16.15
 -- Dumped by pg_dump version 16.15
@@ -2182,7 +2182,7 @@ COPY public.auth_user (id, password, last_login, is_superuser, username, first_n
 6	pbkdf2_sha256$1000000$gW0XaR5oueAWIaUbkUJmuu$kM9m2ZVjqvwD9PcDONNFqkBHovzdnimO8aXLpNkFuQA=	\N	f	Adrich				f	t	2025-06-27 07:30:01.331008+00
 3	pbkdf2_sha256$1000000$rpW7xz0ZPTzlEIe5RN57cp$1rAzp9qQRn4uMfs9Ma5wljFHq65Gy343HP8NFRyjijQ=	2026-03-08 16:12:42.013266+00	f	Trymore	Trymore			t	t	2025-05-12 13:07:03+00
 7	pbkdf2_sha256$1000000$yIZhpFlZKehDqixIHINhcx$/yGeri4tjZzlI6D3ETxaMOEhAz3DD6PS9RjiSXpnNbo=	2026-08-14 08:34:59.556439+00	t	Hussein	Hussein	Migadde	mmhussein13@gmail.com	t	t	2025-08-13 06:59:11.45477+00
-1	pbkdf2_sha256$1000000$d8ktIdodJScXs02GNexfXz$0A0iB3GcOehbMrk+K2BoXKCFEqR8tgJ6AmCxeg3JYeo=	2026-12-03 07:41:46.292686+00	t	hussein			mmhussein13@outlook.com	t	t	2025-05-05 18:53:55+00
+1	pbkdf2_sha256$1000000$d8ktIdodJScXs02GNexfXz$0A0iB3GcOehbMrk+K2BoXKCFEqR8tgJ6AmCxeg3JYeo=	2026-12-04 15:26:21.380974+00	t	hussein			mmhussein13@outlook.com	t	t	2025-05-05 18:53:55+00
 \.
 
 
@@ -3594,7 +3594,9 @@ qd5ajqrd829dt1gidypa29c543fllj1z	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdK
 om908zpom9uk6sx7j8vh8vn8f0y0r3to	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xEMvb:xixs6_oB44gFJFu1WeaUM-N0VrAgPlCY-Dtfr7vWBzY	2026-10-07 08:28:07.011165+00
 csqes5iqa3n9jnxshg97q39nx9h82fu1	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xYfuh:tbO5yKxN_D07gRrCKiRnGK4QNTgneKGJxWh45ynVp8E	2026-12-02 08:47:07.068589+00
 geapj3kpy77cen4zq6f10nossih7tx4r	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xZ1bO:gLI_F0N_CAaPOSRwhBUOqywjy1OIHVFklg6QLH9TFTY	2026-12-03 07:56:38.908621+00
+mdvselm0lqefoq6wwakpzbfttduoao6d	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xZV4L:f95dK3EyICTbPntnhc5bvoqGhb3o1JBI6bx-lcSobrw	2026-12-04 15:24:29.134368+00
 m6lys7aierq7d5eboosvca9j6q759c6t	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xO9tS:K9KCV5KmfsDF1e5e3Pc8cDyLwGl33QMZ-XLA86ypGBo	2026-11-03 08:34:22.186085+00
+r6e5o2ha9or87oq98dwzyli6s5cff92b	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xZVCY:-VYQZTLWKEc5BLlebJV18Y4A04ywdCgvZlntpps-y84	2026-12-04 15:32:58.616355+00
 bam2wfbksf6n122sswzddkopvil1faw5	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xEQd3:ovyHOpfEQMNKh10e9W6W0k_aezmz-poeRLX_pj-_cOk	2026-10-07 12:25:13.998955+00
 ah7t4a9ia2js9tvr73ceg9v22g5sfy9l	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xEQxU:qmd44sOA8fALSOX9MmMjQNWFTMeCbHvsxbPBobmkh4A	2026-10-07 12:46:20.341205+00
 \.
@@ -4205,6 +4207,7 @@ COPY public.inventory_parts (id, part_number, name, description, current_stock, 
 97	14523-Z8G-0000	Gasket-tens Xpro125		1.00	0.00	30.00	Engine & Transmission		2025-05-06 08:02:58.489471+00	2026-11-17 15:48:37.540205+00	1
 137	91003-M8Q-0000	Radial Ball Bearing		1.00	0.00	50.00	Engine & Transmission		2025-05-06 08:29:41.197184+00	2026-10-13 16:58:54.882507+00	1
 9	23100-XMA-0001	Drive Belt		3.00	5.00	996.52	Engine & Transmission		2025-05-05 21:28:13.605717+00	2026-11-26 10:07:57.339159+00	1
+30	5052A-APA-9000	Main Stand SPG.ASSY		4.00	2.00	49.35	Frame and Body		2025-05-05 21:54:55.123104+00	2026-12-04 15:27:48.002+00	1
 102	22131-M92-0003	Ramp Plate		3.00	1.00	300.00	Engine & Transmission		2025-05-06 08:05:31.71597+00	2026-10-13 16:39:54.814878+00	1
 14	43105-ARB-000-A-9	Brake Pads RR		13.00	5.00	140.16	Brakes		2025-05-05 21:33:50.092617+00	2026-12-03 07:44:13.299781+00	1
 350	Lanjack-Medium	Jackets		2.00	0.00	600.00	Accessories		2026-08-27 08:57:41.533824+00	2026-10-16 08:01:43.150765+00	1
@@ -4212,7 +4215,6 @@ COPY public.inventory_parts (id, part_number, name, description, current_stock, 
 38	2902800	Tyre RR 110/80-14” Pireli Bikewise		5.00	5.00	800.00	Wheels and Tires		2025-05-06 06:57:41.482487+00	2026-12-03 07:44:13.304006+00	1
 15	FDB2190EF	Brake Pads FF		10.00	5.00	119.00	Brakes		2025-05-05 21:34:44.654682+00	2026-11-30 08:31:17.577795+00	1
 103	2211A-ARA-0002	Face-Drive Xpro125		2.00	1.00	120.00	Engine & Transmission		2025-05-06 08:06:05.065674+00	2026-11-26 10:07:57.403944+00	1
-16	90309-M9Q-000-M2	Self Lock Nut		2.00	4.00	20.00	Miscellaneous / Universal Parts		2025-05-05 21:36:48.792632+00	2026-11-26 12:24:21.628221+00	1
 365	14520-H6T-0001	Tensioner Lifter		0.00	0.00	562.30	Engine & Transmission		2026-10-02 08:15:15.322903+00	2026-10-21 09:39:52.580149+00	1
 10	22132-ARA-0000	Slide Piece		21.00	15.00	4.86	Engine & Transmission		2025-05-05 21:28:57.890263+00	2026-11-25 13:16:19.335987+00	1
 370	SGI-CRE-WH-L	SGI Core White - Large Helmet		2.00	0.00	749.40	Accessories		2026-10-22 07:50:42.050663+00	2026-10-22 07:50:42.073677+00	2
@@ -4233,7 +4235,7 @@ COPY public.inventory_parts (id, part_number, name, description, current_stock, 
 359	14401-M92-0031-M2	Cam Chain		0.00	0.00	20.00	Engine & Transmission		2026-09-22 11:18:22.105091+00	2026-11-17 15:48:37.535412+00	1
 360	14510-F8A-0001	Cam Chain Tensioner		0.00	0.00	20.00	Engine & Transmission		2026-09-22 11:19:29.76369+00	2026-11-17 15:48:37.537112+00	1
 361	14520-GY6-9012	Tensioner Lifter Assy		0.00	0.00	113.76	Engine & Transmission		2026-09-22 11:20:48.574626+00	2026-11-17 15:48:37.538651+00	1
-30	5052A-APA-9000	Main Stand SPG.ASSY		5.00	2.00	49.35	Frame and Body		2025-05-05 21:54:55.123104+00	2026-11-26 12:24:21.669957+00	1
+16	90309-M9Q-000-M2	Self Lock Nut		1.00	4.00	20.00	Miscellaneous / Universal Parts		2025-05-05 21:36:48.792632+00	2026-12-04 15:27:48.110595+00	1
 374	51404-APA-0000	Seal Dust		2.00	0.00	25.55	Engine & Transmission		2026-11-13 10:56:03.920447+00	2026-11-13 10:57:45.840423+00	1
 375	11203-M9Q-3000	RR Cushion UN Rubber bush		0.00	0.00	20.00	Engine & Transmission		2026-11-17 08:39:19.334278+00	2026-11-17 08:39:19.334314+00	1
 153	14781-A01-A000	VALVE COTTER		8.00	0.00	6.32	Engine & Transmission		2025-06-09 12:42:06.466422+00	2026-11-17 15:48:37.504186+00	1
@@ -4727,7 +4729,6 @@ COPY public.inventory_scooter (id, vin, make, model, year, color, status, hourly
 100	LXMXCA501SXA24090	Sym	Jet 14 200	1983	White	available	650.00	450.00	2025-10-21	31300.00	1010	2026-11-26		2025-12-05 09:48:25.145274+00	2026-11-26 10:07:57.176013+00	1	MR 01 KR GP	\N	\N	B
 55	LXMXCA501RXA28095	Sym	Jet 14 200	2023	White	available	25.00	400.00	2024-06-25	30775.00	6019	2026-11-30		2025-05-19 07:51:09.969848+00	2026-11-30 08:31:17.052553+00	1	LV 14 KR GP	\N	\N	B
 109	LXMXCA501TXA34518	Sym	Jet 14	2026	White	available	650.00	100.00	2026-08-12	33000.00	0	2026-12-01		2026-08-12 12:36:37.840439+00	2026-12-01 08:10:01.765889+00	1	ND 17 VP GP	\N	\N	B
-98	LXMXCA501SXA24088	Sym	Jet 14 200	2025	White	available	650.00	450.00	2025-12-03	33300.00	0	2026-10-16		2025-12-03 08:52:39.880869+00	2026-10-16 07:43:15.411754+00	1	MR 01 HV GP	\N	\N	B
 7	LXMXCA501RXA35903	Sym	Jet 14 200	2023	White	available	25.00	100.00	2025-04-01	30779.00	0	2026-12-02		2025-05-08 08:02:35.264864+00	2026-12-02 07:35:18.494607+00	1	MG 15 PN GP	\N	\N	B
 57	LXMXCA501PXA21919	Sym	Jet 14 200	2023	White	available	25.00	400.00	2024-06-25	30775.00	12083	2026-10-19		2025-05-19 07:54:43.187371+00	2026-10-19 08:25:04.74219+00	1	LV 14 GB GP	\N	\N	B
 40	LXMXCA501RXA30428	Sym	Jet 14 200	2023	White	available	25.00	400.00	2024-12-13	30775.00	4444	2026-10-22		2025-05-13 10:23:59.922266+00	2026-10-22 07:48:27.911341+00	1	MB 96 XY GP	\N	\N	B
@@ -4743,6 +4744,7 @@ COPY public.inventory_scooter (id, vin, make, model, year, color, status, hourly
 6	LXMXCA501RXA35906	Sym	Jet 14 200	2023	White	available	25.00	100.00	2025-04-01	30779.00	0	2026-11-20		2025-05-08 08:00:32.484575+00	2026-11-20 08:12:24.960014+00	1	MG 15 RP GP	\N	\N	B
 111	LXMXCA501TXA34520	Sym	Jet 14	2026	White	available	650.00	100.00	2026-08-12	33000.00	0	2026-11-20		2026-08-12 12:38:33.011926+00	2026-11-20 08:14:15.586644+00	1	ND 17 TZ GP	\N	\N	B
 43	LXMXCA501RXA35846	Sym	Jet 14 200	2023	White	available	25.00	400.00	2024-12-13	30775.00	9125	2026-11-20		2025-05-13 10:32:49.543186+00	2026-11-20 14:35:30.561815+00	1	MB 96 YT GP	\N	\N	B
+98	LXMXCA501SXA24088	Sym	Jet 14 200	2025	White	available	650.00	450.00	2025-12-03	33300.00	0	2026-12-04		2025-12-03 08:52:39.880869+00	2026-12-04 15:27:47.810847+00	1	MR 01 HV GP	\N	\N	B
 \.
 
 
@@ -5685,6 +5687,7 @@ COPY public.service_jobcard (id, job_card_number, status, priority, description,
 676	JC000652	completed	low	39,000km Service	39125	2026-12-02 07:35:18.497994+00	2026-12-02 07:35:18.551851+00	2026-12-02	2026-12-02	2.00	650.00	0.00		7	7	available	1	service	0.00	0.00	0.00	0.00	0.00	0.00
 677	JC000653	completed	urgent	39,000km Service	38930	2026-12-03 07:44:12.111929+00	2026-12-03 07:44:13.638026+00	2026-12-03	2026-12-03	2.50	650.00	0.00		19	7	available	1	service	0.00	0.00	0.00	0.00	0.00	0.00
 675	JC000651	completed	low	30,000km Service	29946	2026-12-02 07:34:00.686159+00	2026-12-02 07:34:00.904723+00	2026-12-02	2026-12-02	1.50	650.00	0.00		51	7	available	1	service	0.00	0.00	0.00	0.00	0.00	0.00
+678	JC000654	completed	urgent	Main Stand Spring	11505	2026-12-04 15:27:47.830846+00	2026-12-04 15:27:48.289477+00	2026-12-04	2026-12-04	0.50	650.00	0.00		98	7	available	1	service	0.00	0.00	0.00	0.00	0.00	0.00
 \.
 
 
@@ -8233,6 +8236,8 @@ COPY public.service_jobcarditem (id, quantity, unit_price, total_price, date_add
 2598	1.00	140.16	140.16	2026-12-03 07:44:13.426939+00	677	14
 2599	1.00	10.00	10.00	2026-12-03 07:44:13.434473+00	677	47
 2600	1.00	800.00	800.00	2026-12-03 07:44:13.516441+00	677	38
+2601	1.00	49.35	49.35	2026-12-04 15:27:48.115617+00	678	30
+2602	1.00	20.00	20.00	2026-12-04 15:27:48.221593+00	678	16
 \.
 
 
@@ -12117,6 +12122,12 @@ COPY public.service_servicechecklist (id, item_name, is_checked, notes, date_cre
 3934	Lights and signals testing	f		2026-12-03 07:44:13.632625+00	2026-12-03 07:44:13.632662+00	677
 3935	Electrical system check	f		2026-12-03 07:44:13.634248+00	2026-12-03 07:44:13.63427+00	677
 3936	Frame and suspension inspection	f		2026-12-03 07:44:13.635849+00	2026-12-03 07:44:13.635871+00	677
+3937	Brake inspection	f		2026-12-04 15:27:48.225834+00	2026-12-04 15:27:48.225858+00	678
+3938	Battery check	f		2026-12-04 15:27:48.28094+00	2026-12-04 15:27:48.280962+00	678
+3939	Tire pressure and condition	f		2026-12-04 15:27:48.283037+00	2026-12-04 15:27:48.283061+00	678
+3940	Lights and signals testing	f		2026-12-04 15:27:48.284647+00	2026-12-04 15:27:48.284668+00	678
+3941	Electrical system check	f		2026-12-04 15:27:48.286324+00	2026-12-04 15:27:48.286348+00	678
+3942	Frame and suspension inspection	f		2026-12-04 15:27:48.288174+00	2026-12-04 15:27:48.288195+00	678
 \.
 
 
@@ -12130,7 +12141,7 @@ COPY public.users_userprofile (id, phone, "position", bio, date_updated, store_i
 6				2025-06-27 07:30:02.18664+00	\N	6				t	25	t	t	\N
 4				2026-03-08 16:12:42.022511+00	1	3				t	25	t	t	
 7	0837288948			2026-08-14 08:34:59.63446+00	\N	7	489 Johannes Ramakhoase Stt	Pretoria	0007	t	50	t	t	avatars/Migadde_Hussein_Madan_DV_2027.jpg
-1				2026-12-03 07:41:46.414997+00	\N	1				t	25	t	t	
+1				2026-12-04 15:26:21.388573+00	\N	1				t	25	t	t	
 \.
 
 
@@ -12460,21 +12471,21 @@ SELECT pg_catalog.setval('public.landing_wishlist_products_id_seq', 1, false);
 -- Name: service_jobcard_id_seq; Type: SEQUENCE SET; Schema: public; Owner: scooteruser
 --
 
-SELECT pg_catalog.setval('public.service_jobcard_id_seq', 677, true);
+SELECT pg_catalog.setval('public.service_jobcard_id_seq', 678, true);
 
 
 --
 -- Name: service_jobcarditem_id_seq; Type: SEQUENCE SET; Schema: public; Owner: scooteruser
 --
 
-SELECT pg_catalog.setval('public.service_jobcarditem_id_seq', 2600, true);
+SELECT pg_catalog.setval('public.service_jobcarditem_id_seq', 2602, true);
 
 
 --
 -- Name: service_servicechecklist_id_seq; Type: SEQUENCE SET; Schema: public; Owner: scooteruser
 --
 
-SELECT pg_catalog.setval('public.service_servicechecklist_id_seq', 3936, true);
+SELECT pg_catalog.setval('public.service_servicechecklist_id_seq', 3942, true);
 
 
 --
@@ -14275,5 +14286,5 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict Z7QzCEEZM6Mf8k0ZxIXalWKRH9LIWMHRa4tfZsec1HKVbb4Ay7w7LjEdto2xpmG
+\unrestrict 9UcMaLbsCg7zBxMXXcoQFdWpefbUHD9Qmm3hVeaBZK6HjHi0CRcLIJM53iyMZWo
 
