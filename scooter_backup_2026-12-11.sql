@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict t99ixueotorzcUUxn923is2o32DVxvuXJf4Nv3TXoh57Kv45E72njLXH6oQJ3eD
+\restrict qJJnc9dHUEnOc5iKbo51ACN30mjMf1G7ZR2qgeo6qBj7x1T5OR8be0uB99BShHS
 
 -- Dumped from database version 16.15
 -- Dumped by pg_dump version 16.15
@@ -2182,7 +2182,7 @@ COPY public.auth_user (id, password, last_login, is_superuser, username, first_n
 6	pbkdf2_sha256$1000000$gW0XaR5oueAWIaUbkUJmuu$kM9m2ZVjqvwD9PcDONNFqkBHovzdnimO8aXLpNkFuQA=	\N	f	Adrich				f	t	2025-06-27 07:30:01.331008+00
 3	pbkdf2_sha256$1000000$rpW7xz0ZPTzlEIe5RN57cp$1rAzp9qQRn4uMfs9Ma5wljFHq65Gy343HP8NFRyjijQ=	2026-03-08 16:12:42.013266+00	f	Trymore	Trymore			t	t	2025-05-12 13:07:03+00
 7	pbkdf2_sha256$1000000$yIZhpFlZKehDqixIHINhcx$/yGeri4tjZzlI6D3ETxaMOEhAz3DD6PS9RjiSXpnNbo=	2026-08-14 08:34:59.556439+00	t	Hussein	Hussein	Migadde	mmhussein13@gmail.com	t	t	2025-08-13 06:59:11.45477+00
-1	pbkdf2_sha256$1000000$d8ktIdodJScXs02GNexfXz$0A0iB3GcOehbMrk+K2BoXKCFEqR8tgJ6AmCxeg3JYeo=	2026-12-11 07:52:35.7866+00	t	hussein			mmhussein13@outlook.com	t	t	2025-05-05 18:53:55+00
+1	pbkdf2_sha256$1000000$d8ktIdodJScXs02GNexfXz$0A0iB3GcOehbMrk+K2BoXKCFEqR8tgJ6AmCxeg3JYeo=	2026-12-11 08:17:05.240505+00	t	hussein			mmhussein13@outlook.com	t	t	2025-05-05 18:53:55+00
 \.
 
 
@@ -3604,6 +3604,7 @@ mdvselm0lqefoq6wwakpzbfttduoao6d	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdK
 siyumboxkwv6w5pjzatxvkkugnaumfsp	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xaTs1:-ZyzFUZNT0LT1qLPAiO_zzYn3bqLCDRaBcuIt4igdV4	2026-12-07 08:19:49.423735+00
 m6lys7aierq7d5eboosvca9j6q759c6t	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xO9tS:K9KCV5KmfsDF1e5e3Pc8cDyLwGl33QMZ-XLA86ypGBo	2026-11-03 08:34:22.186085+00
 r6e5o2ha9or87oq98dwzyli6s5cff92b	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xZVCY:-VYQZTLWKEc5BLlebJV18Y4A04ywdCgvZlntpps-y84	2026-12-04 15:32:58.616355+00
+bzd7g93ra9po9o1x7bgjot1m7jpbcjmc	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xbvs0:_oReWL3Xvu2p9Hb8so4w61lsKQqnEu6FeX2OdokoxY0	2026-12-11 08:25:48.743192+00
 svu15sk8pjzsjc2miu8l59u044g8rfsg	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xaU94:yzJH28olTKmfxY6UWsxrVbLUeEbU0Z89Z3HcGDC873w	2026-12-07 08:37:26.220848+00
 bam2wfbksf6n122sswzddkopvil1faw5	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xEQd3:ovyHOpfEQMNKh10e9W6W0k_aezmz-poeRLX_pj-_cOk	2026-10-07 12:25:13.998955+00
 ktilux4s3q2cwg40tbi4e6u1idp6bsfa	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdKHb_977LzXSupRx7WkeJ1FnNajD7xaJH6luQO5Ub01zq8s8Rb0peqddX5uk52V3_w4K9fKtMQC4BB4hYMTM4gmsRU4wUMgnDISWogmZAVDIsRF3JJMRxHpjWb0_1HM3sw:1xaVFH:EKE6mH1WWfFvue4r5_e9JvNWdwPoQQZ6yXUzHSwFVvY	2026-12-07 09:47:55.901997+00
@@ -3617,7 +3618,6 @@ iwyc5qwyupor9sbmcse863bqh2z0rdmi	.eJxVjEEOwiAQRe_C2hDqgAMu3XuGZpgBqRpISrsy3l2bdK
 --
 
 COPY public.inventory_inventoryalert (id, alert_type, title, description, severity, status, threshold_value, current_value, email_sent, dashboard_notification, date_created, date_updated, date_acknowledged, date_resolved, acknowledged_by_id, created_by_id, part_id, resolved_by_id, scooter_id, store_id) FROM stdin;
-4	low_stock	Low Stock: Tyre FF 100/90-14 Vee Rubber Motorsport	Inventory level for Tyre FF 100/90-14 Vee Rubber Motorsport (328-10090114338) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2025-05-08 20:31:46.151063+00	2025-05-08 20:31:46.151086+00	\N	\N	\N	\N	36	\N	\N	1
 5	low_stock	Low Stock: Tyre RR 110/80-14”  Micheline Auto-X	Inventory level for Tyre RR 110/80-14”  Micheline Auto-X (TYM-6377986) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2025-05-08 20:31:46.167495+00	2025-05-08 20:31:46.167518+00	\N	\N	\N	\N	37	\N	\N	1
 6	low_stock	Low Stock: Tyre RR 110/80-14” Vee Rubber Motorsport	Inventory level for Tyre RR 110/80-14” Vee Rubber Motorsport (328-1108014144) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2025-05-08 20:31:46.279204+00	2025-05-08 20:31:46.279222+00	\N	\N	\N	\N	39	\N	\N	1
 7	low_stock	Low Stock: Tyre RR 120/70-14	Inventory level for Tyre RR 120/70-14 (2770300) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2025-05-08 20:31:46.360072+00	2025-05-08 20:31:46.360091+00	\N	\N	\N	\N	40	\N	\N	1
@@ -3812,15 +3812,8 @@ COPY public.inventory_inventoryalert (id, alert_type, title, description, severi
 194	low_stock	Low Stock: Exhaust Muffler Assy	Inventory level for Exhaust Muffler Assy (18000-X9C-0002-K) is below reorder level. Current stock: 0.00, Reorder level: 1.00	high	new	1.00	0.00	f	t	2026-03-01 08:17:02.921615+00	2026-03-01 08:17:02.921648+00	\N	\N	\N	\N	96	\N	\N	1
 195	low_stock	Low Stock: Tyre Fr 100/90-14	Inventory level for Tyre Fr 100/90-14 (44710-X8A-0000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-03-05 08:12:22.44441+00	2026-03-05 08:12:22.444432+00	\N	\N	\N	\N	283	\N	\N	1
 196	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501SXA24101) is due for maintenance. Last maintenance was 91 days ago.	medium	new	\N	\N	f	t	2026-03-09 08:28:53.425341+00	2026-03-09 08:28:53.425362+00	\N	\N	\N	\N	\N	\N	102	1
-197	low_stock	Low Stock: O-ring 30.8mm	Inventory level for O-ring 30.8mm (91302-M9T-0002) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	new	2.00	2.00	f	t	2026-03-16 08:39:52.532109+00	2026-03-16 08:39:52.532142+00	\N	\N	\N	\N	62	\N	\N	1
 25	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501RXA35867) is due for maintenance. Last maintenance was 91 days ago.	medium	resolved	\N	\N	f	t	2025-05-27 07:41:20.007298+00	2026-03-16 08:55:47.700399+00	2025-05-28 06:49:41.464717+00	2026-03-16 08:55:47.700235+00	1	\N	\N	7	53	1
-198	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501RXA35871) is due for maintenance. Last maintenance was 91 days ago.	medium	new	\N	\N	f	t	2026-03-20 09:51:53.239879+00	2026-03-20 09:51:53.239905+00	\N	\N	\N	\N	\N	\N	53	1
-199	low_stock	Low Stock: Stand Stop Rubber A	Inventory level for Stand Stop Rubber A (50506-ABA-0000) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	new	2.00	2.00	f	t	2026-03-23 07:07:33.155385+00	2026-03-23 07:07:33.155419+00	\N	\N	\N	\N	34	\N	\N	1
-200	low_stock	Low Stock: Valve Ruber Rim	Inventory level for Valve Ruber Rim (211412) is below reorder level. Current stock: 5.00, Reorder level: 5.00	medium	new	5.00	5.00	f	t	2026-03-25 07:54:36.500214+00	2026-03-25 07:54:36.500235+00	\N	\N	\N	\N	47	\N	\N	1
-201	low_stock	Low Stock: Sensor Crox 125	Inventory level for Sensor Crox 125 (44830-XDE-0002) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-03-31 09:27:19.328077+00	2026-03-31 09:27:19.328099+00	\N	\N	\N	\N	92	\N	\N	1
 202	low_stock	Low Stock: Valve Ruber Rim	Inventory level for Valve Ruber Rim (211412) is below reorder level. Current stock: 0.00, Reorder level: 5.00	high	new	5.00	0.00	f	t	2026-04-07 07:57:08.272185+00	2026-04-07 07:57:08.272206+00	\N	\N	\N	\N	311	\N	\N	5
-203	low_stock	Low Stock: Spark Plug	Inventory level for Spark Plug (CR7HSA) is below reorder level. Current stock: 5.00, Reorder level: 5.00	medium	new	5.00	5.00	f	t	2026-04-20 08:58:23.642097+00	2026-04-20 08:58:23.642125+00	\N	\N	\N	\N	11	\N	\N	1
-204	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501PXA21936) is due for maintenance. Last maintenance was 91 days ago.	medium	new	\N	\N	f	t	2026-04-20 08:58:23.870213+00	2026-04-20 08:58:23.870233+00	\N	\N	\N	\N	\N	\N	39	1
 205	low_stock	Low Stock: Crank Shaft Comp Jet14	Inventory level for Crank Shaft Comp Jet14 (13000-XJA-0002) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-05-11 09:15:25.305883+00	2026-05-11 09:15:25.30591+00	\N	\N	\N	\N	313	\N	\N	5
 206	low_stock	Low Stock: Tensioner lifter gasket	Inventory level for Tensioner lifter gasket (14523-Z8G-0000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-05-11 09:15:25.443564+00	2026-05-11 09:15:25.443607+00	\N	\N	\N	\N	314	\N	\N	5
 207	low_stock	Low Stock: Piston Jet14	Inventory level for Piston Jet14 (13101-XJA-0001) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-05-11 09:15:25.449109+00	2026-05-11 09:15:25.449133+00	\N	\N	\N	\N	315	\N	\N	5
@@ -3831,24 +3824,25 @@ COPY public.inventory_inventoryalert (id, alert_type, title, description, severi
 212	low_stock	Low Stock: R Crankcase Gasket	Inventory level for R Crankcase Gasket (11192-XRB-000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-05-11 10:33:21.207946+00	2026-05-11 10:33:21.207969+00	\N	\N	\N	\N	322	\N	\N	1
 213	low_stock	Low Stock: Crank Shaft Comp Jet14	Inventory level for Crank Shaft Comp Jet14 (13000-XJA-0002) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-05-13 07:33:03.856867+00	2026-05-13 07:33:03.856896+00	\N	\N	\N	\N	312	\N	\N	1
 214	low_stock	Low Stock: Cylinder Jet14	Inventory level for Cylinder Jet14 (12100-XJA-0100) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-05-13 07:33:03.924962+00	2026-05-13 07:33:03.924984+00	\N	\N	\N	\N	319	\N	\N	1
-215	low_stock	Low Stock: Brake Disk FR	Inventory level for Brake Disk FR (45121-XMC-0001) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	new	2.00	2.00	f	t	2026-05-15 07:39:51.389295+00	2026-05-15 07:39:51.38933+00	\N	\N	\N	\N	19	\N	\N	1
-216	low_stock	Low Stock: EXH Pipe Gasket Fiddle 150	Inventory level for EXH Pipe Gasket Fiddle 150 (18291-Z8G-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-05-25 14:32:33.66054+00	2026-05-25 14:32:33.660578+00	\N	\N	\N	\N	50	\N	\N	1
 217	low_stock	Low Stock: Exhaust Protector Jet14	Inventory level for Exhaust Protector Jet14 (18317-XPA-0001-K) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-06-11 08:12:20.927691+00	2026-06-11 08:12:20.927728+00	\N	\N	\N	\N	66	\N	\N	1
 218	low_stock	Low Stock: Headlight Assy Jet14 NEW	Inventory level for Headlight Assy Jet14 NEW (33100-X8C-000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-07-01 09:24:27.919579+00	2026-07-01 09:24:27.9196+00	\N	\N	\N	\N	324	\N	\N	1
+215	low_stock	Low Stock: Brake Disk FR	Inventory level for Brake Disk FR (45121-XMC-0001) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	resolved	2.00	2.00	f	t	2026-05-15 07:39:51.389295+00	2026-12-11 08:06:49.723811+00	\N	2026-12-11 08:06:49.723661+00	\N	\N	19	1	\N	1
+204	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501PXA21936) is due for maintenance. Last maintenance was 91 days ago.	medium	resolved	\N	\N	f	t	2026-04-20 08:58:23.870213+00	2026-12-11 08:06:53.806451+00	\N	2026-12-11 08:06:53.806276+00	\N	\N	\N	1	39	1
+203	low_stock	Low Stock: Spark Plug	Inventory level for Spark Plug (CR7HSA) is below reorder level. Current stock: 5.00, Reorder level: 5.00	medium	resolved	5.00	5.00	f	t	2026-04-20 08:58:23.642097+00	2026-12-11 08:06:57.12245+00	\N	2026-12-11 08:06:57.12224+00	\N	\N	11	1	\N	1
+201	low_stock	Low Stock: Sensor Crox 125	Inventory level for Sensor Crox 125 (44830-XDE-0002) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	resolved	1.00	1.00	f	t	2026-03-31 09:27:19.328077+00	2026-12-11 08:07:00.323643+00	\N	2026-12-11 08:07:00.323489+00	\N	\N	92	1	\N	1
+200	low_stock	Low Stock: Valve Ruber Rim	Inventory level for Valve Ruber Rim (211412) is below reorder level. Current stock: 5.00, Reorder level: 5.00	medium	resolved	5.00	5.00	f	t	2026-03-25 07:54:36.500214+00	2026-12-11 08:07:03.59385+00	\N	2026-12-11 08:07:03.593694+00	\N	\N	47	1	\N	1
+199	low_stock	Low Stock: Stand Stop Rubber A	Inventory level for Stand Stop Rubber A (50506-ABA-0000) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	resolved	2.00	2.00	f	t	2026-03-23 07:07:33.155385+00	2026-12-11 08:07:07.137447+00	\N	2026-12-11 08:07:07.137197+00	\N	\N	34	1	\N	1
+198	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501RXA35871) is due for maintenance. Last maintenance was 91 days ago.	medium	resolved	\N	\N	f	t	2026-03-20 09:51:53.239879+00	2026-12-11 08:07:10.804984+00	\N	2026-12-11 08:07:10.804835+00	\N	\N	\N	1	53	1
+197	low_stock	Low Stock: O-ring 30.8mm	Inventory level for O-ring 30.8mm (91302-M9T-0002) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	resolved	2.00	2.00	f	t	2026-03-16 08:39:52.532109+00	2026-12-11 08:07:14.272786+00	\N	2026-12-11 08:07:14.272617+00	\N	\N	62	1	\N	1
 219	low_stock	Low Stock: Headlight Assy Jet14	Inventory level for Headlight Assy Jet14 (33100-X8A-0001) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-07-02 08:39:40.126193+00	2026-07-02 08:39:40.126213+00	\N	\N	\N	\N	119	\N	\N	1
 220	low_stock	Low Stock: PAD COMP FR	Inventory level for PAD COMP FR (45105-LEA-000-A) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-07-03 12:00:07.228619+00	2026-07-03 12:00:07.228648+00	\N	\N	\N	\N	325	\N	\N	1
 221	low_stock	Low Stock: PAD COMP RR	Inventory level for PAD COMP RR (45105-LEA-010-A) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-07-03 12:00:07.295143+00	2026-07-03 12:00:07.295165+00	\N	\N	\N	\N	326	\N	\N	1
 222	low_stock	Low Stock: Seat hing Screw	Inventory level for Seat hing Screw (90105-HHA-0000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-07-08 10:47:08.889351+00	2026-07-08 10:47:08.889371+00	\N	\N	\N	\N	327	\N	\N	1
 223	low_stock	Low Stock: Flange Nut 6mm	Inventory level for Flange Nut 6mm (94050-06040) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-07-08 10:47:08.959324+00	2026-07-08 10:47:08.959355+00	\N	\N	\N	\N	328	\N	\N	1
-224	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501SXA24088) is due for maintenance. Last maintenance was 91 days ago.	medium	new	\N	\N	f	t	2026-07-14 07:40:41.879901+00	2026-07-14 07:40:41.879935+00	\N	\N	\N	\N	\N	\N	98	1
-225	low_stock	Low Stock: Self Lock Nut	Inventory level for Self Lock Nut (90309-M9Q-000-M2) is below reorder level. Current stock: 4.00, Reorder level: 4.00	medium	new	4.00	4.00	f	t	2026-07-29 17:44:40.73884+00	2026-07-29 17:44:40.738871+00	\N	\N	\N	\N	16	\N	\N	1
-226	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501PXA21932) is due for maintenance. Last maintenance was 91 days ago.	medium	new	\N	\N	f	t	2026-07-29 17:44:41.108697+00	2026-07-29 17:44:41.10872+00	\N	\N	\N	\N	\N	\N	38	1
-227	low_stock	Low Stock: Inner Box Lid	Inventory level for Inner Box Lid (81141-X8A-0100) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-08-03 12:35:07.744248+00	2026-08-03 12:35:07.744268+00	\N	\N	\N	\N	94	\N	\N	1
 228	low_stock	Low Stock: Top Box White	Inventory level for Top Box White (PA295A-WT) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-08-13 17:17:50.77727+00	2026-08-13 17:17:50.777292+00	\N	\N	\N	\N	330	\N	\N	1
 229	low_stock	Low Stock: Engine hanger COMP	Inventory level for Engine hanger COMP (50351-ARA-0103) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-08-27 07:32:57.003051+00	2026-08-27 07:32:57.003078+00	\N	\N	\N	\N	342	\N	\N	1
 230	low_stock	Low Stock: Eng. hanger rubber bush	Inventory level for Eng. hanger rubber bush (11102-M9Q-3000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-08-27 08:32:47.427944+00	2026-08-27 08:32:47.427975+00	\N	\N	\N	\N	343	\N	\N	1
 231	low_stock	Low Stock: Ignition Coil Cap	Inventory level for Ignition Coil Cap (XD10F) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-02 09:01:14.964332+00	2026-09-02 09:01:14.964352+00	\N	\N	\N	\N	353	\N	\N	5
-232	low_stock	Low Stock: Engine Oil	Inventory level for Engine Oil (173460) is below reorder level. Current stock: 2.30, Reorder level: 5.00	medium	new	5.00	2.30	f	t	2026-09-04 10:11:53.17013+00	2026-09-04 10:11:53.17015+00	\N	\N	\N	\N	1	\N	\N	1
 233	low_stock	Low Stock: Lock nut 22mm	Inventory level for Lock nut 22mm (90201-GY6-9000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-22 12:07:46.389384+00	2026-09-22 12:07:46.389405+00	\N	\N	\N	\N	356	\N	\N	1
 234	low_stock	Low Stock: Cylinder Head	Inventory level for Cylinder Head (12200-XJA-0001) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-22 12:07:46.513701+00	2026-09-22 12:07:46.513721+00	\N	\N	\N	\N	357	\N	\N	1
 235	low_stock	Low Stock: Cam Chain Guide	Inventory level for Cam Chain Guide (14610-F8A-0001) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-22 12:07:46.518483+00	2026-09-22 12:07:46.518503+00	\N	\N	\N	\N	358	\N	\N	1
@@ -3857,7 +3851,6 @@ COPY public.inventory_inventoryalert (id, alert_type, title, description, severi
 238	low_stock	Low Stock: Tensioner Lifter Assy	Inventory level for Tensioner Lifter Assy (14520-GY6-9011-M1) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-22 12:07:46.534624+00	2026-09-22 12:07:46.534643+00	\N	\N	\N	\N	361	\N	\N	1
 239	low_stock	Low Stock: Mission Cover Gasket	Inventory level for Mission Cover Gasket (21395-Z2D-0000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-22 12:07:46.53927+00	2026-09-22 12:07:46.53929+00	\N	\N	\N	\N	362	\N	\N	1
 240	low_stock	Low Stock: L.Crank Case COMP	Inventory level for L.Crank Case COMP (11200-ARA-0007) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-22 12:07:46.546514+00	2026-09-22 12:07:46.546533+00	\N	\N	\N	\N	355	\N	\N	1
-241	maintenance_due	Maintenance Due: Sym Jet14	Scooter Sym Jet14 (LXMXCA501SXA22583) is due for maintenance. Last maintenance was 91 days ago.	medium	new	\N	\N	f	t	2026-09-30 08:43:04.338681+00	2026-09-30 08:43:04.338701+00	\N	\N	\N	\N	\N	\N	95	1
 242	low_stock	Low Stock: Final gear	Inventory level for Final gear (23432-AJF-0000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-30 13:03:39.172246+00	2026-09-30 13:03:39.172266+00	\N	\N	\N	\N	364	\N	\N	1
 243	low_stock	Low Stock: Drive Shaft	Inventory level for Drive Shaft (23411-A61-0000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-09-30 13:03:39.18084+00	2026-09-30 13:03:39.180862+00	\N	\N	\N	\N	363	\N	\N	1
 244	low_stock	Low Stock: SGI Core White - Large Helmet	Inventory level for SGI Core White - Large Helmet (SGI-CRE-WH-L) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-10-07 12:29:07.844067+00	2026-10-07 12:29:07.84409+00	\N	\N	\N	\N	339	\N	\N	1
@@ -3867,14 +3860,30 @@ COPY public.inventory_inventoryalert (id, alert_type, title, description, severi
 248	low_stock	Low Stock: Tensioner Lifter	Inventory level for Tensioner Lifter (14520-H6T-0001) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-10-22 07:40:37.667469+00	2026-10-22 07:40:37.667499+00	\N	\N	\N	\N	365	\N	\N	1
 249	low_stock	Low Stock: SGI Core White-M Helmet	Inventory level for SGI Core White-M Helmet (SGI-CRE-WH-M) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-10-22 08:42:03.755994+00	2026-10-22 08:42:03.756028+00	\N	\N	\N	\N	340	\N	\N	1
 250	low_stock	Low Stock: SGI Core White - XL Helmet	Inventory level for SGI Core White - XL Helmet (SGI-CRE-WH-XL) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-10-22 08:42:03.805664+00	2026-10-22 08:42:03.805687+00	\N	\N	\N	\N	341	\N	\N	1
+232	low_stock	Low Stock: Engine Oil	Inventory level for Engine Oil (173460) is below reorder level. Current stock: 2.30, Reorder level: 5.00	medium	resolved	5.00	2.30	f	t	2026-09-04 10:11:53.17013+00	2026-12-11 08:06:28.000442+00	\N	2026-12-11 08:06:28.000269+00	\N	\N	1	1	\N	1
+227	low_stock	Low Stock: Inner Box Lid	Inventory level for Inner Box Lid (81141-X8A-0100) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	resolved	1.00	1.00	f	t	2026-08-03 12:35:07.744248+00	2026-12-11 08:06:31.833031+00	\N	2026-12-11 08:06:31.832889+00	\N	\N	94	1	\N	1
+226	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501PXA21932) is due for maintenance. Last maintenance was 91 days ago.	medium	resolved	\N	\N	f	t	2026-07-29 17:44:41.108697+00	2026-12-11 08:06:35.45471+00	\N	2026-12-11 08:06:35.454545+00	\N	\N	\N	1	38	1
+225	low_stock	Low Stock: Self Lock Nut	Inventory level for Self Lock Nut (90309-M9Q-000-M2) is below reorder level. Current stock: 4.00, Reorder level: 4.00	medium	resolved	4.00	4.00	f	t	2026-07-29 17:44:40.73884+00	2026-12-11 08:06:39.097347+00	\N	2026-12-11 08:06:39.097191+00	\N	\N	16	1	\N	1
+224	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501SXA24088) is due for maintenance. Last maintenance was 91 days ago.	medium	resolved	\N	\N	f	t	2026-07-14 07:40:41.879901+00	2026-12-11 08:06:42.714265+00	\N	2026-12-11 08:06:42.71409+00	\N	\N	\N	1	98	1
 251	low_stock	Low Stock: Helmet-SGI Tyro White RPL	Inventory level for Helmet-SGI Tyro White RPL (TyroWhRPL-Small) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-10-22 08:42:03.812454+00	2026-10-22 08:42:03.812481+00	\N	\N	\N	\N	332	\N	\N	1
-252	low_stock	Low Stock: Tyre Plug	Inventory level for Tyre Plug (C0778) is below reorder level. Current stock: 5.00, Reorder level: 5.00	medium	new	5.00	5.00	f	t	2026-10-26 08:39:40.309758+00	2026-10-26 08:39:40.3098+00	\N	\N	\N	\N	254	\N	\N	1
 253	low_stock	Low Stock: Carrier Topbox Sym Jet 14	Inventory level for Carrier Topbox Sym Jet 14 (SR7055) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-10-26 14:21:11.246569+00	2026-10-26 14:21:11.246589+00	\N	\N	\N	\N	63	\N	\N	1
-254	low_stock	Low Stock: Bolt-Disk FR Crox125	Inventory level for Bolt-Disk FR Crox125 (90106-N02-0002) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	new	2.00	2.00	f	t	2026-11-05 08:25:53.607979+00	2026-11-05 08:25:53.607999+00	\N	\N	\N	\N	55	\N	\N	1
 255	low_stock	Low Stock: Brake Pads RR Citycom 300 ABS	Inventory level for Brake Pads RR Citycom 300 ABS (FDB2142EF) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-11-13 10:46:35.837519+00	2026-11-13 10:46:35.837563+00	\N	\N	\N	\N	329	\N	\N	1
 256	low_stock	Low Stock: RR Cushion UN Rubber bush	Inventory level for RR Cushion UN Rubber bush (11203-M9Q-3000) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-11-17 08:50:50.08327+00	2026-11-17 08:50:50.083295+00	\N	\N	\N	\N	375	\N	\N	1
-257	low_stock	Low Stock: Exhaust Valve Jet 14	Inventory level for Exhaust Valve Jet 14 (14721-F8A-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-11-17 15:58:25.229171+00	2026-11-17 15:58:25.229234+00	\N	\N	\N	\N	87	\N	\N	1
-258	low_stock	Low Stock: Intake Valve Jet14	Inventory level for Intake Valve Jet14 (14711-F8A-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-11-17 15:58:25.284527+00	2026-11-17 15:58:25.284549+00	\N	\N	\N	\N	86	\N	\N	1
+258	low_stock	Low Stock: Intake Valve Jet14	Inventory level for Intake Valve Jet14 (14711-F8A-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	resolved	1.00	1.00	f	t	2026-11-17 15:58:25.284527+00	2026-12-11 08:05:44.143847+00	\N	2026-12-11 08:05:44.143583+00	\N	\N	86	1	\N	1
+257	low_stock	Low Stock: Exhaust Valve Jet 14	Inventory level for Exhaust Valve Jet 14 (14721-F8A-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	resolved	1.00	1.00	f	t	2026-11-17 15:58:25.229171+00	2026-12-11 08:05:51.478979+00	\N	2026-12-11 08:05:51.478836+00	\N	\N	87	1	\N	1
+254	low_stock	Low Stock: Bolt-Disk FR Crox125	Inventory level for Bolt-Disk FR Crox125 (90106-N02-0002) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	resolved	2.00	2.00	f	t	2026-11-05 08:25:53.607979+00	2026-12-11 08:05:55.795183+00	\N	2026-12-11 08:05:55.795019+00	\N	\N	55	1	\N	1
+252	low_stock	Low Stock: Tyre Plug	Inventory level for Tyre Plug (C0778) is below reorder level. Current stock: 5.00, Reorder level: 5.00	medium	resolved	5.00	5.00	f	t	2026-10-26 08:39:40.309758+00	2026-12-11 08:06:03.320392+00	\N	2026-12-11 08:06:03.320223+00	\N	\N	254	1	\N	1
+4	low_stock	Low Stock: Tyre FF 100/90-14 Vee Rubber Motorsport	Inventory level for Tyre FF 100/90-14 Vee Rubber Motorsport (328-10090114338) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	resolved	0.00	0.00	f	t	2025-05-08 20:31:46.151063+00	2026-12-11 08:06:18.079076+00	\N	2026-12-11 08:06:18.078804+00	\N	\N	36	1	\N	1
+241	maintenance_due	Maintenance Due: Sym Jet14	Scooter Sym Jet14 (LXMXCA501SXA22583) is due for maintenance. Last maintenance was 91 days ago.	medium	resolved	\N	\N	f	t	2026-09-30 08:43:04.338681+00	2026-12-11 08:06:24.352613+00	\N	2026-12-11 08:06:24.35246+00	\N	\N	\N	1	95	1
+216	low_stock	Low Stock: EXH Pipe Gasket Fiddle 150	Inventory level for EXH Pipe Gasket Fiddle 150 (18291-Z8G-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	resolved	1.00	1.00	f	t	2026-05-25 14:32:33.66054+00	2026-12-11 08:06:46.396712+00	\N	2026-12-11 08:06:46.396562+00	\N	\N	50	1	\N	1
+259	low_stock	Low Stock: Tyre FF 100/90-14 Vee Rubber Motorsport	Inventory level for Tyre FF 100/90-14 Vee Rubber Motorsport (328-10090114338) is below reorder level. Current stock: 0.00, Reorder level: 0.00	high	new	0.00	0.00	f	t	2026-12-11 08:17:05.310285+00	2026-12-11 08:17:05.310319+00	\N	\N	\N	\N	36	\N	\N	1
+260	low_stock	Low Stock: Stand Stop Rubber A	Inventory level for Stand Stop Rubber A (50506-ABA-0000) is below reorder level. Current stock: 2.00, Reorder level: 2.00	medium	new	2.00	2.00	f	t	2026-12-11 08:17:05.378066+00	2026-12-11 08:17:05.378088+00	\N	\N	\N	\N	34	\N	\N	1
+261	low_stock	Low Stock: Exhaust Valve Jet 14	Inventory level for Exhaust Valve Jet 14 (14721-F8A-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-12-11 08:17:05.428554+00	2026-12-11 08:17:05.428576+00	\N	\N	\N	\N	87	\N	\N	1
+262	low_stock	Low Stock: Intake Valve Jet14	Inventory level for Intake Valve Jet14 (14711-F8A-0000) is below reorder level. Current stock: 1.00, Reorder level: 1.00	medium	new	1.00	1.00	f	t	2026-12-11 08:17:05.518092+00	2026-12-11 08:17:05.518119+00	\N	\N	\N	\N	86	\N	\N	1
+263	low_stock	Low Stock: Tyre Plug	Inventory level for Tyre Plug (C0778) is below reorder level. Current stock: 4.00, Reorder level: 5.00	medium	new	5.00	4.00	f	t	2026-12-11 08:17:05.589557+00	2026-12-11 08:17:05.589587+00	\N	\N	\N	\N	254	\N	\N	1
+264	low_stock	Low Stock: Self Lock Nut	Inventory level for Self Lock Nut (90309-M9Q-000-M2) is below reorder level. Current stock: 1.00, Reorder level: 4.00	medium	new	4.00	1.00	f	t	2026-12-11 08:17:05.67276+00	2026-12-11 08:17:05.672779+00	\N	\N	\N	\N	16	\N	\N	1
+265	maintenance_due	Maintenance Due: Sym Jet 14 200	Scooter Sym Jet 14 200 (LXMXCA501PXA21932) is due for maintenance. Last maintenance was 226 days ago.	high	new	\N	\N	f	t	2026-12-11 08:17:05.719071+00	2026-12-11 08:17:05.71909+00	\N	\N	\N	\N	\N	\N	38	1
+266	maintenance_due	Maintenance Due: Sym Jet14	Scooter Sym Jet14 (LXMXCA501SXA22583) is due for maintenance. Last maintenance was 163 days ago.	high	new	\N	\N	f	t	2026-12-11 08:17:05.778202+00	2026-12-11 08:17:05.778221+00	\N	\N	\N	\N	\N	\N	95	1
 \.
 
 
@@ -4204,7 +4213,6 @@ COPY public.inventory_parts (id, part_number, name, description, current_stock, 
 343	11102-M9Q-3000	Eng. hanger rubber bush		4.00	0.00	96.47	Engine		2026-08-27 08:11:38.591078+00	2026-11-13 10:52:04.221452+00	1
 344	Lanpants-34	Pants		0.00	0.00	600.00	Accessories		2026-08-27 08:54:32.024927+00	2026-10-07 12:17:31.185677+00	1
 286	13010-VVC-0000	Piston Ring Set Jet14		2.00	0.00	248.93	Engine & Transmission		2025-11-12 13:10:01.540807+00	2026-10-07 08:22:56.404413+00	1
-15	FDB2190EF	Brake Pads FF		7.00	5.00	119.00	Brakes		2025-05-05 21:34:44.654682+00	2026-12-11 07:56:06.606967+00	1
 366	Lanjack-Medium	Jackets		1.00	0.00	600.00	Accessories		2026-10-07 12:17:31.149824+00	2026-10-07 12:17:31.175426+00	7
 364	23432-AJF-0000	Final gear		2.00	0.00	365.00	Engine & Transmission		2026-09-30 11:52:31.662711+00	2026-10-13 16:52:27.65913+00	1
 368	Lanpants-34	Pants		1.00	0.00	600.00	Accessories		2026-10-07 12:17:31.189315+00	2026-10-07 12:17:31.191128+00	7
@@ -4242,6 +4250,7 @@ COPY public.inventory_parts (id, part_number, name, description, current_stock, 
 289	94601-15000	Piston Pin Clip		6.00	0.00	1.90	Engine & Transmission		2025-11-12 13:12:38.126684+00	2026-11-13 10:57:45.84879+00	1
 1	173460	Engine Oil		134.10	5.00	71.43	Lubricants & Fluids		2025-05-05 19:18:03.334943+00	2026-12-11 07:56:06.523395+00	1
 355	11200-ARA-0007	L.Crank Case COMP		0.00	0.00	7000.00	Engine & Transmission		2026-09-22 10:59:18.626624+00	2026-11-17 15:48:37.490876+00	1
+15	FDB2190EF	Brake Pads FF		17.00	5.00	119.00	Brakes		2025-05-05 21:34:44.654682+00	2026-12-11 08:18:56.755305+00	1
 359	14401-M92-0031-M2	Cam Chain		0.00	0.00	20.00	Engine & Transmission		2026-09-22 11:18:22.105091+00	2026-11-17 15:48:37.535412+00	1
 360	14510-F8A-0001	Cam Chain Tensioner		0.00	0.00	20.00	Engine & Transmission		2026-09-22 11:19:29.76369+00	2026-11-17 15:48:37.537112+00	1
 361	14520-GY6-9012	Tensioner Lifter Assy		0.00	0.00	113.76	Engine & Transmission		2026-09-22 11:20:48.574626+00	2026-11-17 15:48:37.538651+00	1
@@ -4367,6 +4376,7 @@ COPY public.inventory_purchase (id, invoice_number, invoice_date, due_date, stat
 131	10AIPABD9595	2026-12-08	2026-12-08	paid	8500.09	8500.09		2026-12-08 09:57:06.030063+00	2026-12-08 09:57:06.487186+00	1	1	1	3167.74	30.00	10559.12	1108.71	15.00	0.00
 132	10AIPABD9613	2026-12-09	2026-12-09	paid	13899.24	13913.50		2026-12-09 10:41:01.224759+00	2026-12-09 10:41:01.561874+00	1	1	1	8002.46	40.00	20006.15	1800.55	15.00	95.00
 133	10AIPABD9973	2026-12-10	2026-12-10	paid	160.48	174.73		2026-12-10 10:58:20.001889+00	2026-12-10 10:58:52.304989+00	1	1	1	37.96	40.00	94.90	8.54	15.00	95.00
+134	INV-153145	2026-12-11	2026-12-11	paid	1368.50	1656.00		2026-12-11 08:18:56.402716+00	2026-12-11 08:18:56.910207+00	1	2	1	0.00	0.00	1190.00	178.50	15.00	0.00
 \.
 
 
@@ -4647,6 +4657,7 @@ COPY public.inventory_purchaseitem (id, description, quantity, unit_price, part_
 293	Ignition Coil Cap - 30700-T7A-A000	10.00	62.05	26	132	\N	1
 294	Weight Roller - 22121-M9B-0000	60.00	22.34	12	132	\N	1
 295	Bolt-Disk FR Crox125 - 90106-N02-0002	10.00	9.49	55	133	\N	1
+296	Brake Pads FF - FDB2190EF	10.00	119.00	15	134	\N	1
 \.
 
 
@@ -12298,7 +12309,7 @@ COPY public.users_userprofile (id, phone, "position", bio, date_updated, store_i
 6				2025-06-27 07:30:02.18664+00	\N	6				t	25	t	t	\N
 4				2026-03-08 16:12:42.022511+00	1	3				t	25	t	t	
 7	0837288948			2026-08-14 08:34:59.63446+00	\N	7	489 Johannes Ramakhoase Stt	Pretoria	0007	t	50	t	t	avatars/Migadde_Hussein_Madan_DV_2027.jpg
-1				2026-12-11 07:52:39.537138+00	\N	1				t	25	t	t	
+1				2026-12-11 08:17:05.248597+00	\N	1				t	25	t	t	
 \.
 
 
@@ -12460,7 +12471,7 @@ SELECT pg_catalog.setval('public.django_migrations_id_seq', 59, true);
 -- Name: inventory_inventoryalert_id_seq; Type: SEQUENCE SET; Schema: public; Owner: scooteruser
 --
 
-SELECT pg_catalog.setval('public.inventory_inventoryalert_id_seq', 258, true);
+SELECT pg_catalog.setval('public.inventory_inventoryalert_id_seq', 266, true);
 
 
 --
@@ -12474,14 +12485,14 @@ SELECT pg_catalog.setval('public.inventory_parts_id_seq', 375, true);
 -- Name: inventory_purchase_id_seq; Type: SEQUENCE SET; Schema: public; Owner: scooteruser
 --
 
-SELECT pg_catalog.setval('public.inventory_purchase_id_seq', 133, true);
+SELECT pg_catalog.setval('public.inventory_purchase_id_seq', 134, true);
 
 
 --
 -- Name: inventory_purchaseitem_id_seq; Type: SEQUENCE SET; Schema: public; Owner: scooteruser
 --
 
-SELECT pg_catalog.setval('public.inventory_purchaseitem_id_seq', 295, true);
+SELECT pg_catalog.setval('public.inventory_purchaseitem_id_seq', 296, true);
 
 
 --
@@ -14443,5 +14454,5 @@ GRANT ALL ON SCHEMA public TO PUBLIC;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict t99ixueotorzcUUxn923is2o32DVxvuXJf4Nv3TXoh57Kv45E72njLXH6oQJ3eD
+\unrestrict qJJnc9dHUEnOc5iKbo51ACN30mjMf1G7ZR2qgeo6qBj7x1T5OR8be0uB99BShHS
 
