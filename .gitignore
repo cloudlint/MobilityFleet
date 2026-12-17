@@ -8,3 +8,8 @@ env/
 .DS_Store
 *.dump
 node_modules/
+
+# ScootDr database backups and backup logs
+db_backups/
+*_backup_*.sql
+*_backup_*.sql.gz
