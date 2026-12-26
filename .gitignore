@@ -13,3 +13,14 @@ node_modules/
 db_backups/
 *_backup_*.sql
 *_backup_*.sql.gz
+
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
